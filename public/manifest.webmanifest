@@ -1,0 +1,9 @@
+{
+  "name": "MileMatch",
+  "short_name": "MileMatch",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#0f1a2a",
+  "icons": []
+}
